@@ -45,7 +45,7 @@ test('demo report renders on every page under the production CSP', async ({ page
   expectNoErrors(errors);
 });
 
-test('a repository page explains the critical workflow finding and links the exact line', async ({
+test('a repository page explains the critical workflow finding and names the exact line', async ({
   page,
 }) => {
   await page.goto('/');
@@ -53,10 +53,10 @@ test('a repository page explains the critical workflow finding and links the exa
   await expect(page.getByRole('heading', { level: 1, name: /patient-portal-web/ })).toBeVisible();
   const card = page.locator('article#RG010');
   await expect(card).toContainText(/critical/i);
-  await expect(card.getByRole('link', { name: /preview\.yml:13/ })).toHaveAttribute(
-    'href',
-    'https://github.com/cedarline-health/patient-portal-web/blob/main/.github/workflows/preview.yml#L13',
-  );
+  // The demo org is fictional, so its paths are shown as text and never link to github.com.
+  await expect(card.getByText('.github/workflows/preview.yml:13')).toBeVisible();
+  await expect(card.getByRole('link', { name: /preview\.yml:13/ })).toHaveCount(0);
+  await expect(page.getByRole('link', { name: /Open on GitHub/ })).toHaveCount(0);
   await card.getByText('Why it matters and how to fix it').click();
   await expect(card.getByRole('heading', { name: 'How to fix' })).toBeVisible();
 });
