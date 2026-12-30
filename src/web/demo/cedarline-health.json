@@ -1,0 +1,2058 @@
+{
+ "schemaVersion": 1,
+ "tool": {
+  "name": "repo-guard",
+  "version": "1.0.0"
+ },
+ "owner": {
+  "login": "cedarline-health",
+  "type": "Organization",
+  "url": "https://github.com/cedarline-health",
+  "name": "Cedarline Health"
+ },
+ "generatedAt": "2026-12-28T14:00:00.000Z",
+ "authenticated": true,
+ "viewer": "mkoroma-cedarline",
+ "options": {
+  "includeForks": false,
+  "includeArchived": false,
+  "limit": null,
+  "repos": []
+ },
+ "org": {
+  "membersCanForkPrivateRepos": true,
+  "twoFactorRequired": true,
+  "defaultRepoPermission": "read"
+ },
+ "rateLimit": {
+  "limit": 5000,
+  "remaining": 4884,
+  "used": 116,
+  "reset": 1798468860,
+  "resource": "core"
+ },
+ "requests": 116,
+ "incomplete": null,
+ "repos": [
+  {
+   "name": ".github",
+   "fullName": "cedarline-health/.github",
+   "url": "https://github.com/cedarline-health/.github",
+   "visibility": "public",
+   "defaultBranch": "main",
+   "archived": false,
+   "fork": false,
+   "pushedAt": "2026-10-02T15:12:44Z",
+   "language": null,
+   "description": "Organisation profile, default community health files and the shared security policy.",
+   "score": 100,
+   "grade": "A",
+   "coverage": 1,
+   "results": [
+    {
+     "checkId": "RG001",
+     "status": "pass",
+     "severity": "high",
+     "summary": "`main` is covered by a ruleset (4 rule types).",
+     "details": [
+      "Active rules: deletion, non_fast_forward, pull_request, required_status_checks"
+     ]
+    },
+    {
+     "checkId": "RG002",
+     "status": "pass",
+     "severity": "high",
+     "summary": "A ruleset requires 2 approving reviews."
+    },
+    {
+     "checkId": "RG003",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Force pushes and deletion of the default branch are blocked."
+    },
+    {
+     "checkId": "RG004",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Secret scanning is enabled."
+    },
+    {
+     "checkId": "RG005",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Push protection is enabled."
+    },
+    {
+     "checkId": "RG006",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Dependabot alerts are enabled."
+    },
+    {
+     "checkId": "RG007",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Dependabot security updates is enabled."
+    },
+    {
+     "checkId": "RG008",
+     "status": "pass",
+     "severity": "high",
+     "summary": "No open Dependabot alerts."
+    },
+    {
+     "checkId": "RG009",
+     "status": "pass",
+     "severity": "high",
+     "summary": "The default GITHUB_TOKEN is read-only and cannot approve pull requests."
+    },
+    {
+     "checkId": "RG010",
+     "status": "n/a",
+     "severity": "high",
+     "summary": "No GitHub Actions workflows."
+    },
+    {
+     "checkId": "RG011",
+     "status": "n/a",
+     "severity": "medium",
+     "summary": "No GitHub Actions workflows."
+    },
+    {
+     "checkId": "RG012",
+     "status": "n/a",
+     "severity": "medium",
+     "summary": "No GitHub Actions workflows."
+    },
+    {
+     "checkId": "RG013",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Licensed under MIT."
+    },
+    {
+     "checkId": "RG014",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Has SECURITY.md."
+    },
+    {
+     "checkId": "RG015",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Has CODEOWNERS."
+    },
+    {
+     "checkId": "RG016",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Last push 86 days ago."
+    },
+    {
+     "checkId": "RG017",
+     "status": "pass",
+     "severity": "high",
+     "summary": "No outside collaborator has admin."
+    },
+    {
+     "checkId": "RG018",
+     "status": "n/a",
+     "severity": "medium",
+     "summary": "Public repository: forking is expected."
+    },
+    {
+     "checkId": "RG019",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Wiki is turned off."
+    }
+   ]
+  },
+  {
+   "name": "brand-assets",
+   "fullName": "cedarline-health/brand-assets",
+   "url": "https://github.com/cedarline-health/brand-assets",
+   "visibility": "public",
+   "defaultBranch": "main",
+   "archived": false,
+   "fork": false,
+   "pushedAt": "2026-06-30T10:00:00Z",
+   "language": null,
+   "description": "Logos, colour palette and email signature templates.",
+   "score": 68,
+   "grade": "D",
+   "coverage": 1,
+   "results": [
+    {
+     "checkId": "RG001",
+     "status": "pass",
+     "severity": "high",
+     "summary": "`main` is covered by a ruleset (2 rule types).",
+     "details": [
+      "Active rules: deletion, non_fast_forward"
+     ]
+    },
+    {
+     "checkId": "RG002",
+     "status": "fail",
+     "severity": "high",
+     "summary": "Nothing requires a review before changes reach the default branch."
+    },
+    {
+     "checkId": "RG003",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Force pushes and deletion of the default branch are blocked."
+    },
+    {
+     "checkId": "RG004",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Secret scanning is enabled."
+    },
+    {
+     "checkId": "RG005",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Push protection is enabled."
+    },
+    {
+     "checkId": "RG006",
+     "status": "fail",
+     "severity": "high",
+     "summary": "Dependabot alerts are disabled."
+    },
+    {
+     "checkId": "RG007",
+     "status": "fail",
+     "severity": "medium",
+     "summary": "Dependabot security updates is disabled."
+    },
+    {
+     "checkId": "RG008",
+     "status": "n/a",
+     "severity": "high",
+     "summary": "Dependabot alerts are off, so there is nothing to count (see RG006)."
+    },
+    {
+     "checkId": "RG009",
+     "status": "pass",
+     "severity": "high",
+     "summary": "The default GITHUB_TOKEN is read-only and cannot approve pull requests."
+    },
+    {
+     "checkId": "RG010",
+     "status": "n/a",
+     "severity": "high",
+     "summary": "No GitHub Actions workflows."
+    },
+    {
+     "checkId": "RG011",
+     "status": "n/a",
+     "severity": "medium",
+     "summary": "No GitHub Actions workflows."
+    },
+    {
+     "checkId": "RG012",
+     "status": "n/a",
+     "severity": "medium",
+     "summary": "No GitHub Actions workflows."
+    },
+    {
+     "checkId": "RG013",
+     "status": "fail",
+     "severity": "low",
+     "summary": "Public repository with no LICENSE file."
+    },
+    {
+     "checkId": "RG014",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Inherits cedarline-health/.github/SECURITY.md from the owner's .github repository."
+    },
+    {
+     "checkId": "RG015",
+     "status": "fail",
+     "severity": "low",
+     "summary": "No CODEOWNERS file in the root, .github/ or docs/."
+    },
+    {
+     "checkId": "RG016",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Last push 181 days ago."
+    },
+    {
+     "checkId": "RG017",
+     "status": "pass",
+     "severity": "high",
+     "summary": "No outside collaborator has admin."
+    },
+    {
+     "checkId": "RG018",
+     "status": "n/a",
+     "severity": "medium",
+     "summary": "Public repository: forking is expected."
+    },
+    {
+     "checkId": "RG019",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Wiki is turned off."
+    }
+   ]
+  },
+  {
+   "name": "cedarline-design-system",
+   "fullName": "cedarline-health/cedarline-design-system",
+   "url": "https://github.com/cedarline-health/cedarline-design-system",
+   "visibility": "public",
+   "defaultBranch": "main",
+   "archived": false,
+   "fork": false,
+   "pushedAt": "2026-12-15T11:27:40Z",
+   "language": "TypeScript",
+   "description": "Accessible React components and tokens used by the portal and intake forms.",
+   "score": 96,
+   "grade": "A",
+   "coverage": 1,
+   "results": [
+    {
+     "checkId": "RG001",
+     "status": "pass",
+     "severity": "high",
+     "summary": "`main` is covered by a ruleset (3 rule types).",
+     "details": [
+      "Active rules: deletion, non_fast_forward, pull_request"
+     ]
+    },
+    {
+     "checkId": "RG002",
+     "status": "pass",
+     "severity": "high",
+     "summary": "A ruleset requires 2 approving reviews."
+    },
+    {
+     "checkId": "RG003",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Force pushes and deletion of the default branch are blocked."
+    },
+    {
+     "checkId": "RG004",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Secret scanning is enabled."
+    },
+    {
+     "checkId": "RG005",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Push protection is enabled."
+    },
+    {
+     "checkId": "RG006",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Dependabot alerts are enabled."
+    },
+    {
+     "checkId": "RG007",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Dependabot security updates is enabled."
+    },
+    {
+     "checkId": "RG008",
+     "status": "pass",
+     "severity": "high",
+     "summary": "No open Dependabot alerts."
+    },
+    {
+     "checkId": "RG009",
+     "status": "pass",
+     "severity": "high",
+     "summary": "The default GITHUB_TOKEN is read-only and cannot approve pull requests."
+    },
+    {
+     "checkId": "RG010",
+     "status": "pass",
+     "severity": "high",
+     "summary": "None of 2 workflows use pull_request_target."
+    },
+    {
+     "checkId": "RG011",
+     "status": "fail",
+     "severity": "medium",
+     "summary": "1 third-party action reference not pinned to a commit SHA.",
+     "details": [
+      "Unpinned: changesets/action@v1"
+     ],
+     "evidence": [
+      {
+       "path": ".github/workflows/release.yml",
+       "line": 21,
+       "snippet": "changesets/action@v1"
+      }
+     ]
+    },
+    {
+     "checkId": "RG012",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Every workflow declares narrow token permissions."
+    },
+    {
+     "checkId": "RG013",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Licensed under MIT."
+    },
+    {
+     "checkId": "RG014",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Inherits cedarline-health/.github/SECURITY.md from the owner's .github repository."
+    },
+    {
+     "checkId": "RG015",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Has .github/CODEOWNERS."
+    },
+    {
+     "checkId": "RG016",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Last push 13 days ago."
+    },
+    {
+     "checkId": "RG017",
+     "status": "pass",
+     "severity": "high",
+     "summary": "No outside collaborator has admin."
+    },
+    {
+     "checkId": "RG018",
+     "status": "n/a",
+     "severity": "medium",
+     "summary": "Public repository: forking is expected."
+    },
+    {
+     "checkId": "RG019",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Wiki is turned off."
+    }
+   ]
+  },
+  {
+   "name": "chartwell-bridge",
+   "fullName": "cedarline-health/chartwell-bridge",
+   "url": "https://github.com/cedarline-health/chartwell-bridge",
+   "visibility": "private",
+   "defaultBranch": "main",
+   "archived": false,
+   "fork": false,
+   "pushedAt": "2026-12-22T18:40:02Z",
+   "language": "Python",
+   "description": "HL7 v2 and FHIR interface engine between ChartWell EHR and the billing clearinghouse.",
+   "score": 92,
+   "grade": "A",
+   "coverage": 1,
+   "results": [
+    {
+     "checkId": "RG001",
+     "status": "pass",
+     "severity": "high",
+     "summary": "`main` is covered by a ruleset (4 rule types).",
+     "details": [
+      "Active rules: deletion, non_fast_forward, pull_request, required_status_checks"
+     ]
+    },
+    {
+     "checkId": "RG002",
+     "status": "pass",
+     "severity": "high",
+     "summary": "A ruleset requires 2 approving reviews."
+    },
+    {
+     "checkId": "RG003",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Force pushes and deletion of the default branch are blocked."
+    },
+    {
+     "checkId": "RG004",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Secret scanning is enabled."
+    },
+    {
+     "checkId": "RG005",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Push protection is enabled."
+    },
+    {
+     "checkId": "RG006",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Dependabot alerts are enabled."
+    },
+    {
+     "checkId": "RG007",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Dependabot security updates is enabled."
+    },
+    {
+     "checkId": "RG008",
+     "status": "fail",
+     "severity": "high",
+     "summary": "1 open critical or high Dependabot alert.",
+     "details": [
+      "Open alerts: 0 critical, 1 high, 0 medium, 0 low."
+     ]
+    },
+    {
+     "checkId": "RG009",
+     "status": "pass",
+     "severity": "high",
+     "summary": "The default GITHUB_TOKEN is read-only and cannot approve pull requests."
+    },
+    {
+     "checkId": "RG010",
+     "status": "pass",
+     "severity": "high",
+     "summary": "None of 1 workflow use pull_request_target."
+    },
+    {
+     "checkId": "RG011",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Every third-party action is pinned to a full commit SHA."
+    },
+    {
+     "checkId": "RG012",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Every workflow declares narrow token permissions."
+    },
+    {
+     "checkId": "RG013",
+     "status": "n/a",
+     "severity": "low",
+     "summary": "Private repository: a licence file is optional."
+    },
+    {
+     "checkId": "RG014",
+     "status": "n/a",
+     "severity": "low",
+     "summary": "Private repository: reporting goes through internal channels."
+    },
+    {
+     "checkId": "RG015",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Has .github/CODEOWNERS."
+    },
+    {
+     "checkId": "RG016",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Last push 5 days ago."
+    },
+    {
+     "checkId": "RG017",
+     "status": "pass",
+     "severity": "high",
+     "summary": "No outside collaborator has admin."
+    },
+    {
+     "checkId": "RG018",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Forking is disabled."
+    },
+    {
+     "checkId": "RG019",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Wiki is turned off."
+    }
+   ]
+  },
+  {
+   "name": "claims-export",
+   "fullName": "cedarline-health/claims-export",
+   "url": "https://github.com/cedarline-health/claims-export",
+   "visibility": "private",
+   "defaultBranch": "main",
+   "archived": false,
+   "fork": false,
+   "pushedAt": "2026-11-19T07:02:51Z",
+   "language": "Kotlin",
+   "description": "Nightly X12 837 claims export to Northgate Billing Services over SFTP.",
+   "score": 48,
+   "grade": "F",
+   "coverage": 1,
+   "results": [
+    {
+     "checkId": "RG001",
+     "status": "pass",
+     "severity": "high",
+     "summary": "`main` has a branch protection rule."
+    },
+    {
+     "checkId": "RG002",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Branch protection requires 1 approving review."
+    },
+    {
+     "checkId": "RG003",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Force pushes and deletion of the default branch are blocked."
+    },
+    {
+     "checkId": "RG004",
+     "status": "fail",
+     "severity": "high",
+     "summary": "Secret scanning is not available on this repository.",
+     "details": [
+      "Private repositories need GitHub Secret Protection or Code Security to turn this on."
+     ]
+    },
+    {
+     "checkId": "RG005",
+     "status": "fail",
+     "severity": "medium",
+     "summary": "Push protection is not available on this repository.",
+     "details": [
+      "Private repositories need GitHub Secret Protection or Code Security to turn this on."
+     ]
+    },
+    {
+     "checkId": "RG006",
+     "status": "fail",
+     "severity": "high",
+     "summary": "Dependabot alerts are disabled."
+    },
+    {
+     "checkId": "RG007",
+     "status": "fail",
+     "severity": "medium",
+     "summary": "Dependabot security updates is disabled."
+    },
+    {
+     "checkId": "RG008",
+     "status": "n/a",
+     "severity": "high",
+     "summary": "Dependabot alerts are off, so there is nothing to count (see RG006)."
+    },
+    {
+     "checkId": "RG009",
+     "status": "fail",
+     "severity": "high",
+     "summary": "The default GITHUB_TOKEN can write.",
+     "details": [
+      "The default GITHUB_TOKEN can write.",
+      "Workflows may approve pull requests, which lets a workflow satisfy a required review."
+     ]
+    },
+    {
+     "checkId": "RG010",
+     "status": "pass",
+     "severity": "high",
+     "summary": "None of 1 workflow use pull_request_target."
+    },
+    {
+     "checkId": "RG011",
+     "status": "fail",
+     "severity": "medium",
+     "summary": "1 third-party action reference not pinned to a commit SHA.",
+     "details": [
+      "Unpinned: appleboy/scp-action@v0.1.7",
+      "2 first-party action references (actions/*, github/* or your own) use tags. Pinning them too is better practice."
+     ],
+     "evidence": [
+      {
+       "path": ".github/workflows/nightly.yml",
+       "line": 19,
+       "snippet": "appleboy/scp-action@v0.1.7"
+      }
+     ]
+    },
+    {
+     "checkId": "RG012",
+     "status": "fail",
+     "severity": "medium",
+     "summary": "1 of 1 workflow run with inherited or write-all token permissions.",
+     "details": [
+      ".github/workflows/nightly.yml: no top-level permissions block; job export inherit the default."
+     ],
+     "evidence": [
+      {
+       "path": ".github/workflows/nightly.yml",
+       "line": 8,
+       "snippet": "no permissions: block"
+      }
+     ]
+    },
+    {
+     "checkId": "RG013",
+     "status": "n/a",
+     "severity": "low",
+     "summary": "Private repository: a licence file is optional."
+    },
+    {
+     "checkId": "RG014",
+     "status": "n/a",
+     "severity": "low",
+     "summary": "Private repository: reporting goes through internal channels."
+    },
+    {
+     "checkId": "RG015",
+     "status": "fail",
+     "severity": "low",
+     "summary": "No CODEOWNERS file in the root, .github/ or docs/."
+    },
+    {
+     "checkId": "RG016",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Last push 39 days ago."
+    },
+    {
+     "checkId": "RG017",
+     "status": "pass",
+     "severity": "high",
+     "summary": "No outside collaborator has admin."
+    },
+    {
+     "checkId": "RG018",
+     "status": "fail",
+     "severity": "medium",
+     "summary": "Forking is allowed on this private repository."
+    },
+    {
+     "checkId": "RG019",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Wiki is turned off."
+    }
+   ]
+  },
+  {
+   "name": "fhir-sample-data",
+   "fullName": "cedarline-health/fhir-sample-data",
+   "url": "https://github.com/cedarline-health/fhir-sample-data",
+   "visibility": "public",
+   "defaultBranch": "main",
+   "archived": false,
+   "fork": false,
+   "pushedAt": "2025-08-11T12:00:00Z",
+   "language": null,
+   "description": "Synthetic FHIR R4 bundles for interface testing. No real patient data.",
+   "score": 62,
+   "grade": "D",
+   "coverage": 1,
+   "results": [
+    {
+     "checkId": "RG001",
+     "status": "fail",
+     "severity": "high",
+     "summary": "`main` has no branch protection rule and no ruleset. Anyone with write access can push to it directly."
+    },
+    {
+     "checkId": "RG002",
+     "status": "fail",
+     "severity": "high",
+     "summary": "Nothing requires a review before changes reach the default branch."
+    },
+    {
+     "checkId": "RG003",
+     "status": "fail",
+     "severity": "high",
+     "summary": "The default branch allows force pushes and branch deletion."
+    },
+    {
+     "checkId": "RG004",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Secret scanning is enabled."
+    },
+    {
+     "checkId": "RG005",
+     "status": "fail",
+     "severity": "medium",
+     "summary": "Push protection is disabled."
+    },
+    {
+     "checkId": "RG006",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Dependabot alerts are enabled."
+    },
+    {
+     "checkId": "RG007",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Dependabot security updates is enabled."
+    },
+    {
+     "checkId": "RG008",
+     "status": "pass",
+     "severity": "high",
+     "summary": "No open Dependabot alerts."
+    },
+    {
+     "checkId": "RG009",
+     "status": "pass",
+     "severity": "high",
+     "summary": "The default GITHUB_TOKEN is read-only and cannot approve pull requests."
+    },
+    {
+     "checkId": "RG010",
+     "status": "pass",
+     "severity": "high",
+     "summary": "None of 1 workflow use pull_request_target."
+    },
+    {
+     "checkId": "RG011",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Every third-party action is pinned to a full commit SHA.",
+     "details": [
+      "1 first-party action reference (actions/*, github/* or your own) use tags. Pinning them too is better practice."
+     ]
+    },
+    {
+     "checkId": "RG012",
+     "status": "fail",
+     "severity": "medium",
+     "summary": "1 of 1 workflow run with inherited or write-all token permissions.",
+     "details": [
+      ".github/workflows/validate.yml: workflow grants write-all."
+     ],
+     "evidence": [
+      {
+       "path": ".github/workflows/validate.yml",
+       "line": 3,
+       "snippet": "permissions: write-all"
+      }
+     ]
+    },
+    {
+     "checkId": "RG013",
+     "status": "fail",
+     "severity": "low",
+     "summary": "Public repository with no LICENSE file."
+    },
+    {
+     "checkId": "RG014",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Inherits cedarline-health/.github/SECURITY.md from the owner's .github repository."
+    },
+    {
+     "checkId": "RG015",
+     "status": "fail",
+     "severity": "low",
+     "summary": "No CODEOWNERS file in the root, .github/ or docs/."
+    },
+    {
+     "checkId": "RG016",
+     "status": "fail",
+     "severity": "low",
+     "summary": "No push in 16 months, and not archived.",
+     "details": [
+      "Last push 2025-08-11."
+     ]
+    },
+    {
+     "checkId": "RG017",
+     "status": "pass",
+     "severity": "high",
+     "summary": "No outside collaborator has admin."
+    },
+    {
+     "checkId": "RG018",
+     "status": "n/a",
+     "severity": "medium",
+     "summary": "Public repository: forking is expected."
+    },
+    {
+     "checkId": "RG019",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Wiki is on and has pages."
+    }
+   ]
+  },
+  {
+   "name": "infra-terraform",
+   "fullName": "cedarline-health/infra-terraform",
+   "url": "https://github.com/cedarline-health/infra-terraform",
+   "visibility": "private",
+   "defaultBranch": "main",
+   "archived": false,
+   "fork": false,
+   "pushedAt": "2026-12-18T21:14:09Z",
+   "language": "HCL",
+   "description": "Terraform for the clinic network edge, identity provider and cloud accounts.",
+   "score": 92,
+   "grade": "A",
+   "coverage": 1,
+   "results": [
+    {
+     "checkId": "RG001",
+     "status": "pass",
+     "severity": "high",
+     "summary": "`main` has a branch protection rule."
+    },
+    {
+     "checkId": "RG002",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Branch protection requires 2 approving reviews."
+    },
+    {
+     "checkId": "RG003",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Force pushes and deletion of the default branch are blocked."
+    },
+    {
+     "checkId": "RG004",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Secret scanning is enabled."
+    },
+    {
+     "checkId": "RG005",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Push protection is enabled."
+    },
+    {
+     "checkId": "RG006",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Dependabot alerts are enabled."
+    },
+    {
+     "checkId": "RG007",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Dependabot security updates is enabled."
+    },
+    {
+     "checkId": "RG008",
+     "status": "pass",
+     "severity": "high",
+     "summary": "No open Dependabot alerts."
+    },
+    {
+     "checkId": "RG009",
+     "status": "pass",
+     "severity": "high",
+     "summary": "The default GITHUB_TOKEN is read-only and cannot approve pull requests."
+    },
+    {
+     "checkId": "RG010",
+     "status": "pass",
+     "severity": "high",
+     "summary": "None of 1 workflow use pull_request_target."
+    },
+    {
+     "checkId": "RG011",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Every third-party action is pinned to a full commit SHA."
+    },
+    {
+     "checkId": "RG012",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Every workflow declares narrow token permissions."
+    },
+    {
+     "checkId": "RG013",
+     "status": "n/a",
+     "severity": "low",
+     "summary": "Private repository: a licence file is optional."
+    },
+    {
+     "checkId": "RG014",
+     "status": "n/a",
+     "severity": "low",
+     "summary": "Private repository: reporting goes through internal channels."
+    },
+    {
+     "checkId": "RG015",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Has .github/CODEOWNERS."
+    },
+    {
+     "checkId": "RG016",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Last push 9 days ago."
+    },
+    {
+     "checkId": "RG017",
+     "status": "fail",
+     "severity": "high",
+     "summary": "1 outside collaborator has admin: rk-northgate-ops."
+    },
+    {
+     "checkId": "RG018",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Forking is disabled."
+    },
+    {
+     "checkId": "RG019",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Wiki is turned off."
+    }
+   ]
+  },
+  {
+   "name": "intake-forms",
+   "fullName": "cedarline-health/intake-forms",
+   "url": "https://github.com/cedarline-health/intake-forms",
+   "visibility": "private",
+   "defaultBranch": "main",
+   "archived": false,
+   "fork": false,
+   "pushedAt": "2026-12-09T13:33:20Z",
+   "language": "TypeScript",
+   "description": "Patient intake and consent forms served on the clinic check-in tablets.",
+   "score": 83,
+   "grade": "B",
+   "coverage": 1,
+   "results": [
+    {
+     "checkId": "RG001",
+     "status": "pass",
+     "severity": "high",
+     "summary": "`main` is covered by a ruleset (1 rule types).",
+     "details": [
+      "Active rules: pull_request"
+     ]
+    },
+    {
+     "checkId": "RG002",
+     "status": "pass",
+     "severity": "high",
+     "summary": "A ruleset requires 1 approving review."
+    },
+    {
+     "checkId": "RG003",
+     "status": "fail",
+     "severity": "high",
+     "summary": "The default branch allows force pushes and branch deletion."
+    },
+    {
+     "checkId": "RG004",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Secret scanning is enabled."
+    },
+    {
+     "checkId": "RG005",
+     "status": "fail",
+     "severity": "medium",
+     "summary": "Push protection is disabled."
+    },
+    {
+     "checkId": "RG006",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Dependabot alerts are enabled."
+    },
+    {
+     "checkId": "RG007",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Dependabot security updates is enabled."
+    },
+    {
+     "checkId": "RG008",
+     "status": "pass",
+     "severity": "high",
+     "summary": "No critical or high alerts (2 lower open).",
+     "details": [
+      "Open alerts: 0 critical, 0 high, 1 medium, 1 low."
+     ]
+    },
+    {
+     "checkId": "RG009",
+     "status": "pass",
+     "severity": "high",
+     "summary": "The default GITHUB_TOKEN is read-only and cannot approve pull requests."
+    },
+    {
+     "checkId": "RG010",
+     "status": "pass",
+     "severity": "high",
+     "summary": "None of 1 workflow use pull_request_target."
+    },
+    {
+     "checkId": "RG011",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Every third-party action is pinned to a full commit SHA."
+    },
+    {
+     "checkId": "RG012",
+     "status": "fail",
+     "severity": "medium",
+     "summary": "1 of 1 workflow run with inherited or write-all token permissions.",
+     "details": [
+      ".github/workflows/ci.yml: no top-level permissions block; job deploy inherit the default."
+     ],
+     "evidence": [
+      {
+       "path": ".github/workflows/ci.yml",
+       "line": 16,
+       "snippet": "no permissions: block"
+      }
+     ]
+    },
+    {
+     "checkId": "RG013",
+     "status": "n/a",
+     "severity": "low",
+     "summary": "Private repository: a licence file is optional."
+    },
+    {
+     "checkId": "RG014",
+     "status": "n/a",
+     "severity": "low",
+     "summary": "Private repository: reporting goes through internal channels."
+    },
+    {
+     "checkId": "RG015",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Has CODEOWNERS."
+    },
+    {
+     "checkId": "RG016",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Last push 19 days ago."
+    },
+    {
+     "checkId": "RG017",
+     "status": "pass",
+     "severity": "high",
+     "summary": "No outside collaborator has admin."
+    },
+    {
+     "checkId": "RG018",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Forking is disabled."
+    },
+    {
+     "checkId": "RG019",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Wiki is turned off."
+    }
+   ]
+  },
+  {
+   "name": "it-onboarding-docs",
+   "fullName": "cedarline-health/it-onboarding-docs",
+   "url": "https://github.com/cedarline-health/it-onboarding-docs",
+   "visibility": "private",
+   "defaultBranch": "main",
+   "archived": false,
+   "fork": false,
+   "pushedAt": "2026-12-01T09:12:00Z",
+   "language": null,
+   "description": "New starter runbooks (repository created, not yet populated).",
+   "score": 100,
+   "grade": "A",
+   "coverage": 1,
+   "results": [
+    {
+     "checkId": "RG001",
+     "status": "n/a",
+     "severity": "high",
+     "summary": "Empty repository: no default branch yet."
+    },
+    {
+     "checkId": "RG002",
+     "status": "n/a",
+     "severity": "high",
+     "summary": "Empty repository: no default branch yet."
+    },
+    {
+     "checkId": "RG003",
+     "status": "n/a",
+     "severity": "high",
+     "summary": "Empty repository: no default branch yet."
+    },
+    {
+     "checkId": "RG004",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Secret scanning is enabled."
+    },
+    {
+     "checkId": "RG005",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Push protection is enabled."
+    },
+    {
+     "checkId": "RG006",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Dependabot alerts are enabled."
+    },
+    {
+     "checkId": "RG007",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Dependabot security updates is enabled."
+    },
+    {
+     "checkId": "RG008",
+     "status": "n/a",
+     "severity": "high",
+     "summary": "Empty repository: no default branch yet."
+    },
+    {
+     "checkId": "RG009",
+     "status": "pass",
+     "severity": "high",
+     "summary": "The default GITHUB_TOKEN is read-only and cannot approve pull requests."
+    },
+    {
+     "checkId": "RG010",
+     "status": "n/a",
+     "severity": "high",
+     "summary": "Empty repository: no default branch yet."
+    },
+    {
+     "checkId": "RG011",
+     "status": "n/a",
+     "severity": "medium",
+     "summary": "Empty repository: no default branch yet."
+    },
+    {
+     "checkId": "RG012",
+     "status": "n/a",
+     "severity": "medium",
+     "summary": "Empty repository: no default branch yet."
+    },
+    {
+     "checkId": "RG013",
+     "status": "n/a",
+     "severity": "low",
+     "summary": "Empty repository: no default branch yet."
+    },
+    {
+     "checkId": "RG014",
+     "status": "n/a",
+     "severity": "low",
+     "summary": "Empty repository: no default branch yet."
+    },
+    {
+     "checkId": "RG015",
+     "status": "n/a",
+     "severity": "low",
+     "summary": "Empty repository: no default branch yet."
+    },
+    {
+     "checkId": "RG016",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Last push 27 days ago."
+    },
+    {
+     "checkId": "RG017",
+     "status": "pass",
+     "severity": "high",
+     "summary": "No outside collaborator has admin."
+    },
+    {
+     "checkId": "RG018",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Forking is disabled."
+    },
+    {
+     "checkId": "RG019",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Wiki is turned off."
+    }
+   ]
+  },
+  {
+   "name": "kiosk-checkin",
+   "fullName": "cedarline-health/kiosk-checkin",
+   "url": "https://github.com/cedarline-health/kiosk-checkin",
+   "visibility": "private",
+   "defaultBranch": "main",
+   "archived": false,
+   "fork": false,
+   "pushedAt": "2025-09-03T16:20:00Z",
+   "language": "Swift",
+   "description": "iPad self check-in app from the 2024 pilot at the Boone clinic.",
+   "score": 32,
+   "grade": "F",
+   "coverage": 1,
+   "results": [
+    {
+     "checkId": "RG001",
+     "status": "fail",
+     "severity": "high",
+     "summary": "`main` has no branch protection rule and no ruleset. Anyone with write access can push to it directly."
+    },
+    {
+     "checkId": "RG002",
+     "status": "fail",
+     "severity": "high",
+     "summary": "Nothing requires a review before changes reach the default branch."
+    },
+    {
+     "checkId": "RG003",
+     "status": "fail",
+     "severity": "high",
+     "summary": "The default branch allows force pushes and branch deletion."
+    },
+    {
+     "checkId": "RG004",
+     "status": "fail",
+     "severity": "high",
+     "summary": "Secret scanning is disabled."
+    },
+    {
+     "checkId": "RG005",
+     "status": "fail",
+     "severity": "medium",
+     "summary": "Push protection is disabled."
+    },
+    {
+     "checkId": "RG006",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Dependabot alerts are enabled."
+    },
+    {
+     "checkId": "RG007",
+     "status": "fail",
+     "severity": "medium",
+     "summary": "Dependabot security updates is disabled."
+    },
+    {
+     "checkId": "RG008",
+     "status": "pass",
+     "severity": "high",
+     "summary": "No open Dependabot alerts."
+    },
+    {
+     "checkId": "RG009",
+     "status": "fail",
+     "severity": "high",
+     "summary": "The default GITHUB_TOKEN can write.",
+     "details": [
+      "The default GITHUB_TOKEN can write."
+     ]
+    },
+    {
+     "checkId": "RG010",
+     "status": "n/a",
+     "severity": "high",
+     "summary": "No GitHub Actions workflows."
+    },
+    {
+     "checkId": "RG011",
+     "status": "n/a",
+     "severity": "medium",
+     "summary": "No GitHub Actions workflows."
+    },
+    {
+     "checkId": "RG012",
+     "status": "n/a",
+     "severity": "medium",
+     "summary": "No GitHub Actions workflows."
+    },
+    {
+     "checkId": "RG013",
+     "status": "n/a",
+     "severity": "low",
+     "summary": "Private repository: a licence file is optional."
+    },
+    {
+     "checkId": "RG014",
+     "status": "n/a",
+     "severity": "low",
+     "summary": "Private repository: reporting goes through internal channels."
+    },
+    {
+     "checkId": "RG015",
+     "status": "fail",
+     "severity": "low",
+     "summary": "No CODEOWNERS file in the root, .github/ or docs/."
+    },
+    {
+     "checkId": "RG016",
+     "status": "fail",
+     "severity": "low",
+     "summary": "No push in 15 months, and not archived.",
+     "details": [
+      "Last push 2025-09-03."
+     ]
+    },
+    {
+     "checkId": "RG017",
+     "status": "pass",
+     "severity": "high",
+     "summary": "No outside collaborator has admin."
+    },
+    {
+     "checkId": "RG018",
+     "status": "fail",
+     "severity": "medium",
+     "summary": "Forking is allowed on this private repository."
+    },
+    {
+     "checkId": "RG019",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Wiki is turned off."
+    }
+   ]
+  },
+  {
+   "name": "mdm-scripts",
+   "fullName": "cedarline-health/mdm-scripts",
+   "url": "https://github.com/cedarline-health/mdm-scripts",
+   "visibility": "private",
+   "defaultBranch": "main",
+   "archived": false,
+   "fork": false,
+   "pushedAt": "2026-12-26T10:01:00Z",
+   "language": "PowerShell",
+   "description": "Device enrolment, BitLocker escrow and Wi-Fi profile scripts pushed by the MDM.",
+   "score": 47,
+   "grade": "F",
+   "coverage": 1,
+   "results": [
+    {
+     "checkId": "RG001",
+     "status": "fail",
+     "severity": "high",
+     "summary": "`main` has no branch protection rule and no ruleset. Anyone with write access can push to it directly."
+    },
+    {
+     "checkId": "RG002",
+     "status": "fail",
+     "severity": "high",
+     "summary": "Nothing requires a review before changes reach the default branch."
+    },
+    {
+     "checkId": "RG003",
+     "status": "fail",
+     "severity": "high",
+     "summary": "The default branch allows force pushes and branch deletion."
+    },
+    {
+     "checkId": "RG004",
+     "status": "fail",
+     "severity": "high",
+     "summary": "Secret scanning is disabled."
+    },
+    {
+     "checkId": "RG005",
+     "status": "fail",
+     "severity": "medium",
+     "summary": "Push protection is disabled."
+    },
+    {
+     "checkId": "RG006",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Dependabot alerts are enabled."
+    },
+    {
+     "checkId": "RG007",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Dependabot security updates is enabled."
+    },
+    {
+     "checkId": "RG008",
+     "status": "pass",
+     "severity": "high",
+     "summary": "No open Dependabot alerts."
+    },
+    {
+     "checkId": "RG009",
+     "status": "pass",
+     "severity": "high",
+     "summary": "The default GITHUB_TOKEN is read-only and cannot approve pull requests."
+    },
+    {
+     "checkId": "RG010",
+     "status": "n/a",
+     "severity": "high",
+     "summary": "No GitHub Actions workflows."
+    },
+    {
+     "checkId": "RG011",
+     "status": "n/a",
+     "severity": "medium",
+     "summary": "No GitHub Actions workflows."
+    },
+    {
+     "checkId": "RG012",
+     "status": "n/a",
+     "severity": "medium",
+     "summary": "No GitHub Actions workflows."
+    },
+    {
+     "checkId": "RG013",
+     "status": "n/a",
+     "severity": "low",
+     "summary": "Private repository: a licence file is optional."
+    },
+    {
+     "checkId": "RG014",
+     "status": "n/a",
+     "severity": "low",
+     "summary": "Private repository: reporting goes through internal channels."
+    },
+    {
+     "checkId": "RG015",
+     "status": "fail",
+     "severity": "low",
+     "summary": "No CODEOWNERS file in the root, .github/ or docs/."
+    },
+    {
+     "checkId": "RG016",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Last push 2 days ago."
+    },
+    {
+     "checkId": "RG017",
+     "status": "pass",
+     "severity": "high",
+     "summary": "No outside collaborator has admin."
+    },
+    {
+     "checkId": "RG018",
+     "status": "fail",
+     "severity": "medium",
+     "summary": "Forking is allowed on this private repository."
+    },
+    {
+     "checkId": "RG019",
+     "status": "fail",
+     "severity": "low",
+     "summary": "Wiki is on but has no pages."
+    }
+   ]
+  },
+  {
+   "name": "patient-portal-web",
+   "fullName": "cedarline-health/patient-portal-web",
+   "url": "https://github.com/cedarline-health/patient-portal-web",
+   "visibility": "private",
+   "defaultBranch": "main",
+   "archived": false,
+   "fork": false,
+   "pushedAt": "2026-12-27T22:48:31Z",
+   "language": "TypeScript",
+   "description": "Patient portal: appointments, secure messages and bill pay.",
+   "score": 44,
+   "grade": "F",
+   "coverage": 1,
+   "results": [
+    {
+     "checkId": "RG001",
+     "status": "pass",
+     "severity": "high",
+     "summary": "`main` has a branch protection rule."
+    },
+    {
+     "checkId": "RG002",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Branch protection requires 1 approving review."
+    },
+    {
+     "checkId": "RG003",
+     "status": "fail",
+     "severity": "high",
+     "summary": "The default branch allows force pushes."
+    },
+    {
+     "checkId": "RG004",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Secret scanning is enabled."
+    },
+    {
+     "checkId": "RG005",
+     "status": "fail",
+     "severity": "medium",
+     "summary": "Push protection is disabled."
+    },
+    {
+     "checkId": "RG006",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Dependabot alerts are enabled."
+    },
+    {
+     "checkId": "RG007",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Dependabot security updates is enabled."
+    },
+    {
+     "checkId": "RG008",
+     "status": "fail",
+     "severity": "critical",
+     "summary": "5 open critical or high Dependabot alerts.",
+     "details": [
+      "Open alerts: 2 critical, 3 high, 1 medium, 0 low."
+     ]
+    },
+    {
+     "checkId": "RG009",
+     "status": "fail",
+     "severity": "high",
+     "summary": "The default GITHUB_TOKEN can write.",
+     "details": [
+      "The default GITHUB_TOKEN can write."
+     ]
+    },
+    {
+     "checkId": "RG010",
+     "status": "fail",
+     "severity": "critical",
+     "summary": ".github/workflows/preview.yml runs pull request code with repository secrets.",
+     "details": [
+      "The workflow is triggered by pull_request_target and checks out the pull request head. Code from a fork runs with a write token and secrets."
+     ],
+     "evidence": [
+      {
+       "path": ".github/workflows/preview.yml",
+       "line": 13,
+       "snippet": "checks out the pull request head"
+      }
+     ]
+    },
+    {
+     "checkId": "RG011",
+     "status": "fail",
+     "severity": "medium",
+     "summary": "3 third-party action references not pinned to a commit SHA.",
+     "details": [
+      "Unpinned: cypress-io/github-action@v6, tj-actions/changed-files@v44, peter-evans/create-or-update-comment@v4",
+      "5 first-party action references (actions/*, github/* or your own) use tags. Pinning them too is better practice."
+     ],
+     "evidence": [
+      {
+       "path": ".github/workflows/ci.yml",
+       "line": 20,
+       "snippet": "cypress-io/github-action@v6"
+      },
+      {
+       "path": ".github/workflows/preview.yml",
+       "line": 20,
+       "snippet": "tj-actions/changed-files@v44"
+      },
+      {
+       "path": ".github/workflows/preview.yml",
+       "line": 22,
+       "snippet": "peter-evans/create-or-update-comment@v4"
+      }
+     ]
+    },
+    {
+     "checkId": "RG012",
+     "status": "fail",
+     "severity": "medium",
+     "summary": "2 of 2 workflows run with inherited or write-all token permissions.",
+     "details": [
+      ".github/workflows/ci.yml: no top-level permissions block; jobs test, e2e inherit the default.",
+      ".github/workflows/preview.yml: no top-level permissions block; job preview inherit the default."
+     ],
+     "evidence": [
+      {
+       "path": ".github/workflows/ci.yml",
+       "line": 5,
+       "snippet": "no permissions: block"
+      },
+      {
+       "path": ".github/workflows/preview.yml",
+       "line": 8,
+       "snippet": "no permissions: block"
+      }
+     ]
+    },
+    {
+     "checkId": "RG013",
+     "status": "n/a",
+     "severity": "low",
+     "summary": "Private repository: a licence file is optional."
+    },
+    {
+     "checkId": "RG014",
+     "status": "n/a",
+     "severity": "low",
+     "summary": "Private repository: reporting goes through internal channels."
+    },
+    {
+     "checkId": "RG015",
+     "status": "fail",
+     "severity": "low",
+     "summary": "No CODEOWNERS file in the root, .github/ or docs/."
+    },
+    {
+     "checkId": "RG016",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Last push 0 days ago."
+    },
+    {
+     "checkId": "RG017",
+     "status": "pass",
+     "severity": "high",
+     "summary": "No outside collaborator has admin."
+    },
+    {
+     "checkId": "RG018",
+     "status": "fail",
+     "severity": "medium",
+     "summary": "Forking is allowed on this private repository."
+    },
+    {
+     "checkId": "RG019",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Wiki is turned off."
+    }
+   ]
+  },
+  {
+   "name": "scheduling-api",
+   "fullName": "cedarline-health/scheduling-api",
+   "url": "https://github.com/cedarline-health/scheduling-api",
+   "visibility": "private",
+   "defaultBranch": "main",
+   "archived": false,
+   "fork": false,
+   "pushedAt": "2026-12-23T16:05:12Z",
+   "language": "Go",
+   "description": "Appointment scheduling service used by the portal, the call centre and the kiosks.",
+   "score": 100,
+   "grade": "A",
+   "coverage": 1,
+   "results": [
+    {
+     "checkId": "RG001",
+     "status": "pass",
+     "severity": "high",
+     "summary": "`main` is covered by a ruleset (4 rule types).",
+     "details": [
+      "Active rules: deletion, non_fast_forward, pull_request, required_status_checks"
+     ]
+    },
+    {
+     "checkId": "RG002",
+     "status": "pass",
+     "severity": "high",
+     "summary": "A ruleset requires 2 approving reviews."
+    },
+    {
+     "checkId": "RG003",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Force pushes and deletion of the default branch are blocked."
+    },
+    {
+     "checkId": "RG004",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Secret scanning is enabled."
+    },
+    {
+     "checkId": "RG005",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Push protection is enabled."
+    },
+    {
+     "checkId": "RG006",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Dependabot alerts are enabled."
+    },
+    {
+     "checkId": "RG007",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Dependabot security updates is enabled."
+    },
+    {
+     "checkId": "RG008",
+     "status": "pass",
+     "severity": "high",
+     "summary": "No critical or high alerts (1 lower open).",
+     "details": [
+      "Open alerts: 0 critical, 0 high, 0 medium, 1 low."
+     ]
+    },
+    {
+     "checkId": "RG009",
+     "status": "pass",
+     "severity": "high",
+     "summary": "The default GITHUB_TOKEN is read-only and cannot approve pull requests."
+    },
+    {
+     "checkId": "RG010",
+     "status": "pass",
+     "severity": "high",
+     "summary": "None of 1 workflow use pull_request_target."
+    },
+    {
+     "checkId": "RG011",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Every third-party action is pinned to a full commit SHA."
+    },
+    {
+     "checkId": "RG012",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Every workflow declares narrow token permissions."
+    },
+    {
+     "checkId": "RG013",
+     "status": "n/a",
+     "severity": "low",
+     "summary": "Private repository: a licence file is optional."
+    },
+    {
+     "checkId": "RG014",
+     "status": "n/a",
+     "severity": "low",
+     "summary": "Private repository: reporting goes through internal channels."
+    },
+    {
+     "checkId": "RG015",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Has .github/CODEOWNERS."
+    },
+    {
+     "checkId": "RG016",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Last push 4 days ago."
+    },
+    {
+     "checkId": "RG017",
+     "status": "pass",
+     "severity": "high",
+     "summary": "No outside collaborator has admin."
+    },
+    {
+     "checkId": "RG018",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Forking is disabled."
+    },
+    {
+     "checkId": "RG019",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Wiki is turned off."
+    }
+   ]
+  },
+  {
+   "name": "status-page",
+   "fullName": "cedarline-health/status-page",
+   "url": "https://github.com/cedarline-health/status-page",
+   "visibility": "public",
+   "defaultBranch": "main",
+   "archived": false,
+   "fork": false,
+   "pushedAt": "2026-11-28T08:44:00Z",
+   "language": "HTML",
+   "description": "Public service status page for the patient portal and phone lines.",
+   "score": 72,
+   "grade": "C",
+   "coverage": 1,
+   "results": [
+    {
+     "checkId": "RG001",
+     "status": "fail",
+     "severity": "high",
+     "summary": "`main` has no branch protection rule and no ruleset. Anyone with write access can push to it directly."
+    },
+    {
+     "checkId": "RG002",
+     "status": "fail",
+     "severity": "high",
+     "summary": "Nothing requires a review before changes reach the default branch."
+    },
+    {
+     "checkId": "RG003",
+     "status": "fail",
+     "severity": "high",
+     "summary": "The default branch allows force pushes and branch deletion."
+    },
+    {
+     "checkId": "RG004",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Secret scanning is enabled."
+    },
+    {
+     "checkId": "RG005",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Push protection is enabled."
+    },
+    {
+     "checkId": "RG006",
+     "status": "pass",
+     "severity": "high",
+     "summary": "Dependabot alerts are enabled."
+    },
+    {
+     "checkId": "RG007",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Dependabot security updates is enabled."
+    },
+    {
+     "checkId": "RG008",
+     "status": "pass",
+     "severity": "high",
+     "summary": "No open Dependabot alerts."
+    },
+    {
+     "checkId": "RG009",
+     "status": "pass",
+     "severity": "high",
+     "summary": "The default GITHUB_TOKEN is read-only and cannot approve pull requests."
+    },
+    {
+     "checkId": "RG010",
+     "status": "pass",
+     "severity": "high",
+     "summary": "None of 1 workflow use pull_request_target."
+    },
+    {
+     "checkId": "RG011",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Every third-party action is pinned to a full commit SHA.",
+     "details": [
+      "4 first-party action references (actions/*, github/* or your own) use tags. Pinning them too is better practice."
+     ]
+    },
+    {
+     "checkId": "RG012",
+     "status": "pass",
+     "severity": "medium",
+     "summary": "Every workflow declares narrow token permissions."
+    },
+    {
+     "checkId": "RG013",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Licensed under Apache-2.0."
+    },
+    {
+     "checkId": "RG014",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Inherits cedarline-health/.github/SECURITY.md from the owner's .github repository."
+    },
+    {
+     "checkId": "RG015",
+     "status": "fail",
+     "severity": "low",
+     "summary": "No CODEOWNERS file in the root, .github/ or docs/."
+    },
+    {
+     "checkId": "RG016",
+     "status": "pass",
+     "severity": "low",
+     "summary": "Last push 30 days ago."
+    },
+    {
+     "checkId": "RG017",
+     "status": "pass",
+     "severity": "high",
+     "summary": "No outside collaborator has admin."
+    },
+    {
+     "checkId": "RG018",
+     "status": "n/a",
+     "severity": "medium",
+     "summary": "Public repository: forking is expected."
+    },
+    {
+     "checkId": "RG019",
+     "status": "fail",
+     "severity": "low",
+     "summary": "Wiki is on but has no pages."
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "name": "hl7-parser",
+   "reason": "fork"
+  },
+  {
+   "name": "legacy-fax-gateway",
+   "reason": "archived"
+  }
+ ],
+ "summary": {
+  "score": 74,
+  "grade": "C",
+  "repos": 14,
+  "counts": {
+   "pass": 161,
+   "fail": 60,
+   "needs-token": 0,
+   "no-access": 0,
+   "n/a": 45,
+   "error": 0
+  },
+  "failsBySeverity": {
+   "critical": 2,
+   "high": 25,
+   "medium": 20,
+   "low": 13
+  },
+  "coverage": 1
+ }
+}

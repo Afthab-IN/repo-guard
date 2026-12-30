@@ -1,0 +1,11 @@
+dist
+dist-cli
+node_modules
+pnpm-lock.yaml
+pnpm-workspace.yaml
+docs/screenshots
+test-results
+playwright-report
+fixtures/*.json
+src/web/demo/*.json
+*.tgz

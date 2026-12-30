@@ -1,0 +1,12 @@
+{
+  // The audit engine must run in Node and in the browser: no DOM types, no Node types.
+  // If core code reaches for window, document, process or Buffer, this config fails the build.
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.core.tsbuildinfo",
+    "lib": ["ES2023"],
+    "types": []
+  },
+  "include": ["src/core", "src/testing"],
+  "exclude": ["src/**/*.test.ts"]
+}
