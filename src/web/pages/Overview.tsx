@@ -16,6 +16,7 @@ function fails(r: RepoReport, sev: Severity) {
 }
 
 function SummaryBand({ report }: { report: AuditReport }) {
+  const { source } = useReport();
   const s = report.summary;
   const quota = report.rateLimit;
   return (
@@ -33,9 +34,15 @@ function SummaryBand({ report }: { report: AuditReport }) {
         <h1 id="sum-h" className="band__title">
           {report.owner.name ?? report.owner.login}
           <span className="band__login">
-            <a href={report.owner.url} rel="noreferrer">
-              github.com/{report.owner.login}
-            </a>
+            {source === 'demo' ? (
+              <span title="Fictional organisation, not a real GitHub account">
+                github.com/{report.owner.login} (fictional)
+              </span>
+            ) : (
+              <a href={report.owner.url} rel="noreferrer">
+                github.com/{report.owner.login}
+              </a>
+            )}
           </span>
         </h1>
         <dl className="facts">

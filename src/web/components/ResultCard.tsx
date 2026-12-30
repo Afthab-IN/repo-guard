@@ -4,6 +4,7 @@ import type { CheckDefinition, CheckResult, RepoReport } from '../../core/types'
 import { splitCode } from '../lib/util';
 import { SeverityTag, StatusGlyph } from './marks';
 import { STATUS_LABEL } from '../lib/labels';
+import { useReport } from '../state';
 
 export function Summary({ text }: { text: string }) {
   return (
@@ -57,6 +58,7 @@ export function ResultCard({
   showRepo?: boolean;
   open?: boolean;
 }) {
+  const { source } = useReport();
   return (
     <article
       className={`result result--${result.status.replace('/', '')}`}
@@ -100,15 +102,22 @@ export function ResultCard({
             .filter((e) => e.path)
             .map((e, i) => (
               <li key={i}>
-                <a
-                  href={`${repo.url}/blob/${encodeURIComponent(repo.defaultBranch)}/${e.path}${e.line ? `#L${e.line}` : ''}`}
-                  rel="noreferrer"
-                  target="_blank"
-                >
-                  {e.path}
-                  {e.line ? `:${e.line}` : ''}
-                  <span className="sr-only"> (opens on GitHub in a new tab)</span>
-                </a>
+                {source === 'live' ? (
+                  <a
+                    href={`${repo.url}/blob/${encodeURIComponent(repo.defaultBranch)}/${e.path}${e.line ? `#L${e.line}` : ''}`}
+                    rel="noreferrer"
+                    target="_blank"
+                  >
+                    {e.path}
+                    {e.line ? `:${e.line}` : ''}
+                    <span className="sr-only"> (opens on GitHub in a new tab)</span>
+                  </a>
+                ) : (
+                  <span className="evidence__path">
+                    {e.path}
+                    {e.line ? `:${e.line}` : ''}
+                  </span>
+                )}
                 {e.snippet && <code>{e.snippet}</code>}
               </li>
             ))}

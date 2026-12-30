@@ -12,7 +12,7 @@ import { useReport } from '../state';
 export default function RepoPage() {
   const { name = '' } = useParams();
   const { hash } = useLocation();
-  const { report } = useReport();
+  const { report, source } = useReport();
   const repo = report?.repos.find((r) => r.name === name);
 
   useEffect(() => {
@@ -63,11 +63,13 @@ export default function RepoPage() {
           <p className="band__kicker">{report.owner.login}</p>
           <h1 id="repo-h" className="band__title">
             {repo.name}
-            <span className="band__login">
-              <a href={repo.url} rel="noreferrer" target="_blank">
-                Open on GitHub <ArrowSquareOut size={13} aria-hidden="true" />
-              </a>
-            </span>
+            {source === 'live' && (
+              <span className="band__login">
+                <a href={repo.url} rel="noreferrer" target="_blank">
+                  Open on GitHub <ArrowSquareOut size={13} aria-hidden="true" />
+                </a>
+              </span>
+            )}
           </h1>
           {repo.description && <p className="band__desc">{repo.description}</p>}
           <dl className="facts">
