@@ -26,6 +26,7 @@ export interface CliIO {
   /** True when standard error is an interactive terminal (progress line and colour). */
   isTTY: boolean;
   writeFile?: (path: string, data: string) => Promise<void>;
+  appendFile?: (path: string, data: string) => Promise<void>;
   probeWiki?: (owner: string, repo: string) => Promise<boolean | null>;
   sleep?: (ms: number) => Promise<void>;
   now?: Date;
@@ -128,6 +129,11 @@ export async function runCli(argv: string[], io: CliIO): Promise<number> {
     if (!args.quiet) io.stderr(`Wrote ${args.format} report to ${args.output}\n`);
   } else {
     io.stdout(text);
+  }
+
+  if (args.summaryMd) {
+    if (!io.appendFile) throw new Error('No file writer available.');
+    await io.appendFile(args.summaryMd, formatReport(report, 'md'));
   }
 
   if (report.incomplete) {

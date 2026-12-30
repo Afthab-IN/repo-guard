@@ -1,0 +1,55 @@
+# Weekly Repo Guard audit of every repository in this organisation.
+# Copy to .github/workflows/repo-guard.yml in any repository of the organisation.
+#
+# Findings appear in three places: the job summary (Markdown), the Security tab
+# (code scanning, from the SARIF upload) and the job status (fails on high or critical).
+#
+# REPO_GUARD_TOKEN: a fine-grained personal access token (or GitHub App token) owned by
+# the organisation, read-only, for all repositories:
+#   Repository permissions: Administration, Contents, Dependabot alerts, Metadata = Read
+#   Organization permissions: Administration = Read
+# The default GITHUB_TOKEN cannot read other repositories' settings, so most checks
+# would show "no access". Settings GitHub only shows to admins are reported as such.
+name: repo-guard
+
+on:
+  schedule:
+    - cron: '17 6 * * 1' # Mondays 06:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: repo-guard
+  cancel-in-progress: true
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      security-events: write # upload SARIF to code scanning
+    steps:
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+
+      # For supply-chain safety, pin the tool too: github:Afthab-IN/repo-guard#<commit-sha>
+      - name: Audit repositories
+        env:
+          GITHUB_TOKEN: ${{ secrets.REPO_GUARD_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+        run: >
+          npx --yes github:Afthab-IN/repo-guard "$OWNER"
+          --format sarif --output repo-guard.sarif
+          --summary-md "$GITHUB_STEP_SUMMARY"
+          --fail-on high
+
+      - name: Upload to code scanning
+        if: ${{ !cancelled() && hashFiles('repo-guard.sarif') != '' }}
+        uses: github/codeql-action/upload-sarif@51f77329afa6477de8c49fc9c7046c15b9a4e79d # v3.29.5
+        with:
+          sarif_file: repo-guard.sarif
+          category: repo-guard

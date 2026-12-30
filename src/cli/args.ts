@@ -9,6 +9,7 @@ export interface CliArgs {
   format: OutputFormat;
   failOn: FailOn;
   output: string | null;
+  summaryMd: string | null;
   repos: string[];
   limit: number | null;
   includeForks: boolean;
@@ -40,6 +41,7 @@ Options
                           so the token does not end up in your shell history.
   -f, --format <format>   table (default), json, sarif or md
   -o, --output <file>     Write the report to a file instead of standard output
+  --summary-md <file>     Also append a Markdown report to this file (use "$GITHUB_STEP_SUMMARY")
   --fail-on <severity>    Exit 1 if any finding is at or above: critical, high, medium, low or none
                           (default none)
   --repo <name>           Only audit this repository. Repeat it, or separate names with commas.
@@ -73,6 +75,7 @@ export function parseArgs(argv: string[]): CliArgs {
     format: 'table',
     failOn: 'none',
     output: null,
+    summaryMd: null,
     repos: [],
     limit: null,
     includeForks: false,
@@ -134,6 +137,9 @@ export function parseArgs(argv: string[]): CliArgs {
       case '-o':
       case '--output':
         args.output = take(flag, inline);
+        break;
+      case '--summary-md':
+        args.summaryMd = take(flag, inline);
         break;
       case '--repo':
         args.repos.push(

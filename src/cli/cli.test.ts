@@ -23,6 +23,9 @@ function io(over: Partial<CliIO> = {}) {
     writeFile: async (p, d) => {
       files.set(p, d);
     },
+    appendFile: async (p, d) => {
+      files.set(p, (files.get(p) ?? '') + d);
+    },
     probeWiki: async (_o, repo) => fixture.wikiPages[repo] ?? null,
     sleep: async () => undefined,
     now: NOW,
@@ -191,6 +194,28 @@ describe('runCli output', () => {
     expect(t.out).toEqual([]);
     expect(JSON.parse(t.files.get('repo-guard.sarif') ?? '{}').runs).toHaveLength(1);
     expect(t.err.join('')).toContain('Wrote sarif report to repo-guard.sarif');
+  });
+
+  it('appends a Markdown summary alongside the main format (for $GITHUB_STEP_SUMMARY)', async () => {
+    const t = io({ env: { GITHUB_TOKEN: 't' } });
+    t.files.set('summary.md', '## Earlier step\n');
+    const code = await runCli(
+      [
+        'cedarline-health',
+        '-f',
+        'sarif',
+        '-o',
+        'out.sarif',
+        '--summary-md',
+        'summary.md',
+        '--fail-on',
+        'critical',
+      ],
+      t.io,
+    );
+    expect(code).toBe(EXIT.findings);
+    expect(t.files.get('summary.md')).toMatch(/^## Earlier step\n# Repo Guard report: cedarline-health/);
+    expect(t.files.has('out.sarif')).toBe(true);
   });
 
   it('uses colour only on a terminal without NO_COLOR', async () => {

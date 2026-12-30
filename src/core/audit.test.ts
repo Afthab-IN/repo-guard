@@ -56,7 +56,9 @@ describe('audit against recorded cedarline-health responses (token)', async () =
     expect(statusOf(report, 'infra-terraform', 'RG017')?.summary).toBe(
       '1 outside collaborator has admin: rk-northgate-ops.',
     );
-    expect(statusOf(report, 'claims-export', 'RG009')?.details).toHaveLength(2);
+    expect(statusOf(report, 'claims-export', 'RG009')?.details).toEqual([
+      'Workflows may approve pull requests, which lets a workflow satisfy a required review.',
+    ]);
     expect(statusOf(report, 'claims-export', 'RG008')?.status).toBe('n/a');
     expect(statusOf(report, 'mdm-scripts', 'RG019')?.summary).toBe('Wiki is on but has no pages.');
     expect(statusOf(report, 'fhir-sample-data', 'RG019')?.status).toBe('pass');

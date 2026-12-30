@@ -2,7 +2,7 @@
  * Node entry point. Uses only Node built-ins (global fetch from Node 20+, fs/promises), so the
  * installed CLI has zero runtime dependencies.
  */
-import { writeFile } from 'node:fs/promises';
+import { appendFile, writeFile } from 'node:fs/promises';
 import type { FetchLike } from '../core';
 import { runCli } from './run';
 
@@ -38,6 +38,7 @@ const code = await runCli(process.argv.slice(2), {
   env: process.env,
   isTTY: Boolean(process.stderr.isTTY),
   writeFile: (path, data) => writeFile(path, data, 'utf8'),
+  appendFile: (path, data) => appendFile(path, data, 'utf8'),
   probeWiki,
 });
 process.exitCode = code;

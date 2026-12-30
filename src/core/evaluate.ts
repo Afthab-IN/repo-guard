@@ -206,7 +206,7 @@ function actionsToken(f: RepoFacts): Outcome {
   return {
     status: 'fail',
     summary: problems[0] ?? '',
-    details: problems,
+    details: problems.slice(1),
     severity: a.value.defaultWorkflowPermissions === 'write' ? 'high' : 'medium',
   };
 }

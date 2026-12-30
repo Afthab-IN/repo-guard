@@ -29,7 +29,7 @@ function sha(seed: string): string {
   return out.slice(0, 40);
 }
 
-/** Advisory ids in GitHub's GHSA format, generated: these are fixture alerts, not real advisories. */
+/** Advisory ids in GitHub's GHSA format, invented for the fixtures: these are not real advisories. */
 function fakeGhsa(seed: string): string {
   const alphabet = '23456789cfghjmpqrvwx';
   const hex = sha(seed);

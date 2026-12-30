@@ -658,7 +658,6 @@
      "severity": "high",
      "summary": "The default GITHUB_TOKEN can write.",
      "details": [
-      "The default GITHUB_TOKEN can write.",
       "Workflows may approve pull requests, which lets a workflow satisfy a required review."
      ]
     },
@@ -1368,10 +1367,7 @@
      "checkId": "RG009",
      "status": "fail",
      "severity": "high",
-     "summary": "The default GITHUB_TOKEN can write.",
-     "details": [
-      "The default GITHUB_TOKEN can write."
-     ]
+     "summary": "The default GITHUB_TOKEN can write."
     },
     {
      "checkId": "RG010",
@@ -1639,10 +1635,7 @@
      "checkId": "RG009",
      "status": "fail",
      "severity": "high",
-     "summary": "The default GITHUB_TOKEN can write.",
-     "details": [
-      "The default GITHUB_TOKEN can write."
-     ]
+     "summary": "The default GITHUB_TOKEN can write."
     },
     {
      "checkId": "RG010",
