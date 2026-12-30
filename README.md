@@ -2,7 +2,7 @@
 
 Audits every repository a GitHub user or organisation owns for the settings that keep code and builds safe, grades each one, and says exactly how to fix what it finds. One engine, two front ends: a web page and a command-line tool for CI.
 
-**Live demo:** https://repo-guard.vercel.app
+**Live demo:** https://afthab-repo-guard.vercel.app
 
 ![Overview of the Cedarline Health demo audit: a C grade medallion, severity counts, repositories worst first and the checks that fail most](docs/screenshots/overview.png)
 
